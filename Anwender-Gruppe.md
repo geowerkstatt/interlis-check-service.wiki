@@ -14,7 +14,6 @@ Agenda:
     - Visionen GeoWerkstatt mit ilicop
          - Thematik AV (DMAV)
          - Features / Module 
-         - Roadmap
 * Organisatorisches
     - Organisationsform 
     - Sitzungsrhythmus 
