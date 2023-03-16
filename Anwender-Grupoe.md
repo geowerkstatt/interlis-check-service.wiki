@@ -20,7 +20,6 @@ Agenda:
     - Sitzungsrhythmus 
     - GitHub Repo / INTERLIS Forum ([INTERLIS - INTERLIS Forum - Fragen und Antworten aus erster Hand](https://interlis.discourse.group/))
 * Finanzen und Ressourcen 
-* Kommunikation und Marketing
 * Nächste Schritte / Hausaufgaben
     - Ideen & Wünsche auf GitHub eintragen 
     - 2.Treffen Herbst > Termin vereinbaren
