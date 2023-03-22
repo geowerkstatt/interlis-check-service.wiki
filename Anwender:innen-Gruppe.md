@@ -37,3 +37,7 @@ Teilnehmer:innen:
 Protokoll:
 Liegt in Form der Besprechungsfolien vor. 
 [202300322_UserGroup#1.pdf](https://github.com/GeoWerkstatt/interlis-check-service/files/11040492/202300322_UserGroup.1.pdf)
+
+******
+Nächstes Treffen:
+20. September 2023, 09:00 – 10:00 Uhr, per Teams. Interessierte sind herzlich willkommen: Mail an office@geowerkstatt.ch
