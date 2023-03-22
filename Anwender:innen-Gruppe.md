@@ -22,3 +22,18 @@ Agenda:
 * Nächste Schritte / Hausaufgaben
     - Ideen & Wünsche auf GitHub eintragen 
     - 2.Treffen Herbst > Termin vereinbaren
+
+******
+Teilnehmer:innen:
+- Maud Pfammatter, Kanton TG
+- Lea Felber, Kanton ZG
+- Nico Rohrbach, Bundesamt für Energie
+- Romedi Filli, Kanton SH
+- Felix Berger, Kanton SH
+- Philipp Lüthi, GeoWerkstatt
+- Oliver Grimm, GeoWerkstatt
+
+******
+Protokoll:
+Liegt in Form der Besprechungsfolien vor. 
+[202300322_UserGroup#1.pdf](https://github.com/GeoWerkstatt/interlis-check-service/files/11040492/202300322_UserGroup.1.pdf)
