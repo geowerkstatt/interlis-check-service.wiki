@@ -1,4 +1,11 @@
-Die ilicop User-Gruppe wird per 22. März 2023 initiiert. Weitere Details folgen.
+# User-Group Meeting #2, 20.09.2023 (09:00-10:00 Uhr), per Teams
+
+Agenda:
+
+* Erweiterung "Datahub": Information zum Projekt
+* Support externe Kataloge mittels `dataset:` - Option: Bedarfsklärung
+* Offene Issues
+* Verschiedenes
 
 
 ***
