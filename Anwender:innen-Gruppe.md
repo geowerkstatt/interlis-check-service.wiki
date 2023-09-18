@@ -3,7 +3,7 @@
 Agenda:
 
 * Erweiterung "Datahub": Information zum Projekt
-* Support externe Kataloge mittels `ilidata:` - Option: Bedarfsklärung
+* Support externe Kataloge mittels `ilidata:` - Option: Bedarfsklärung (https://github.com/GeoWerkstatt/interlis-check-service/issues/157)
 * Offene Issues
 * Verschiedenes
 
