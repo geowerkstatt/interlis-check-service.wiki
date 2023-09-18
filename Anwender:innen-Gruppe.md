@@ -3,7 +3,7 @@
 Agenda:
 
 * Erweiterung "Datahub": Information zum Projekt
-* Support externe Kataloge mittels `dataset:` - Option: Bedarfsklärung
+* Support externe Kataloge mittels `ilidata:` - Option: Bedarfsklärung
 * Offene Issues
 * Verschiedenes
 
