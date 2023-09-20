@@ -1,3 +1,9 @@
+# User-Group Meeting #3, 13.03.2024 (13:30-14:30 Uhr), per Teams
+Agenda:
+tbd
+
+***************
+
 # User-Group Meeting #2, 20.09.2023 (09:00-10:00 Uhr), per Teams
 
 Agenda:
