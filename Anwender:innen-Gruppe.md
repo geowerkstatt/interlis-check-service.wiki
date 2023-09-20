@@ -28,7 +28,7 @@ Teilnehmer:innen:
 ******
 Protokoll:
 Liegt in Form der Besprechungsfolien vor: 
-[20230920_UserGroup#2.pdf](https://github.com/GeoWerkstatt/interlis-check-service/files/12671018/20230920_UserGroup.2.pdf)
+[20230920_UserGroup#2.pdf](https://github.com/GeoWerkstatt/interlis-check-service/files/12671144/20230920_UserGroup.2.pdf)
 
 
 ***
