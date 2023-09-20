@@ -7,6 +7,23 @@ Agenda:
 * Offene Issues
 * Verschiedenes
 
+******
+Teilnehmer:innen:
+- Maud Pfammatter, Kanton TG
+- Nico Rohrbach, Bundesamt für Energie
+- Romedi Filli, Kanton SH
+- Felix Berger, Kanton SH
+- Michael Burkard, Kanton TG
+- Daniel Aemisegger, Kanton TG
+- Stefan Henrich, moflex / Geostandards.ch
+- Philipp Lüthi, GeoWerkstatt
+- Oliver Grimm, GeoWerkstatt
+
+******
+Protokoll:
+Liegt in Form der Besprechungsfolien vor. 
+[20230920_UserGroup#2.pdf](https://github.com/GeoWerkstatt/interlis-check-service/files/11040492/20230920_UserGroup.2.pdf)
+
 
 ***
 
