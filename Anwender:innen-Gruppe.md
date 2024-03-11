@@ -1,6 +1,12 @@
 # User-Group Meeting #3, 13.03.2024 (13:30-14:30 Uhr), per Teams
 Agenda:
-tbd
+
+* Informationen zu geopilot (Datahub-Projekt Kantone SH und TG, basierend auf ilicop)
+* Resultate AREA-Refactoring ilivalidator
+* ilicop-Erweiterungen Frühling 2024
+* Info DMAV
+* Offene Issues
+* Verschiedenes
 
 ***************
 
