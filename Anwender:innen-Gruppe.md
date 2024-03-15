@@ -20,15 +20,18 @@ Agenda:
 ******
 Teilnehmer:innen:
 - Maud Pfammatter, Kanton TG
-- Marc Schmied, BAZL
+- Marc Schmid, BAZL
+- Urs Gyseler, Kanton SH
 - Romedi Filli, Kanton SH
 - Felix Berger, Kanton SH
 - Michael Burkard, Kanton TG
+- Daniel Aemisegger, Kanton TG
 - Philipp Lüthi, GeoWerkstatt
 - Oliver Grimm, GeoWerkstatt
 
 entschuldigt:
 - Stefan Henrich, moflex / Geostandards.ch
+- Christian Sieber, Kanton ZG
 
 ******
 Protokoll:
