@@ -3,7 +3,6 @@
 # User-Group Meeting #4, 18.09.2023 (13:30-14:30 Uhr), per Teams
 
 Agenda:
-
 tdb
 
 **********************
@@ -34,7 +33,7 @@ entschuldigt:
 ******
 Protokoll:
 Liegt in Form der Besprechungsfolien vor: 
-[20240313_UserGroup#3.pdf](https://github.com/GeoWerkstatt/interlis-check-service/files/12671144/20230920_UserGroup.2.pdf)
+[20240313_UserGroup#3.pdf](https://github.com/GeoWerkstatt/interlis-check-service/files/14612444/20240313_UserGroup.3.pdf)
 
 
 ***************
