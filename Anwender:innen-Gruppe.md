@@ -1,3 +1,13 @@
+***************
+
+# User-Group Meeting #4, 18.09.2023 (13:30-14:30 Uhr), per Teams
+
+Agenda:
+
+tdb
+
+**********************
+
 # User-Group Meeting #3, 13.03.2024 (13:30-14:30 Uhr), per Teams
 Agenda:
 
@@ -7,6 +17,25 @@ Agenda:
 * Info DMAV
 * Offene Issues
 * Verschiedenes
+
+******
+Teilnehmer:innen:
+- Maud Pfammatter, Kanton TG
+- Marc Schmied, BAZL
+- Romedi Filli, Kanton SH
+- Felix Berger, Kanton SH
+- Michael Burkard, Kanton TG
+- Philipp Lüthi, GeoWerkstatt
+- Oliver Grimm, GeoWerkstatt
+
+entschuldigt:
+- Stefan Henrich, moflex / Geostandards.ch
+
+******
+Protokoll:
+Liegt in Form der Besprechungsfolien vor: 
+[20240313_UserGroup#3.pdf](https://github.com/GeoWerkstatt/interlis-check-service/files/12671144/20230920_UserGroup.2.pdf)
+
 
 ***************
 
