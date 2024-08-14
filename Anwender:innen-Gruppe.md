@@ -3,9 +3,11 @@
 # User-Group Meeting #4, 18.09.2023 (13:30-14:30 Uhr), per Teams
 
 Agenda:
+* Erfahrungsbericht geopilot Kt.SH
 * Erweiterungsvorhaben: Administrations-Oberfläche (Demo) / Verbesserte Logausgabe (Demo)
 * Prüfprofil-Support
 * Umfrage Bedarf Mehrsprachigkeit der Validierung
+* Map Extent
 
 
 **********************
