@@ -3,7 +3,9 @@
 # User-Group Meeting #4, 18.09.2023 (13:30-14:30 Uhr), per Teams
 
 Agenda:
-tdb
+* Erweiterungsvorhaben: Administrations-Oberfläche (Demo) / Verbesserte Logausgabe
+* Prüfprofil-Support
+
 
 **********************
 
