@@ -11,7 +11,7 @@ Aktueller Release:
 Features:
 * Umfrage Bedarf Mehrsprachigkeit der Validierung
 * Map Extent
-* Diff
+* Diff-Viewer
 
 **********************
 
