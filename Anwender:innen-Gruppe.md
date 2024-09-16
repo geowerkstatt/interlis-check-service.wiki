@@ -2,13 +2,16 @@
 
 # User-Group Meeting #4, 18.09.2023 (13:30-14:30 Uhr), per Teams
 
-Agenda:
+## Agenda:
+Aktueller Release:
 * Erfahrungsbericht geopilot Kt.SH
-* Präsentation aktuellster Release: Redesign & Administrations-Oberfläche (Demo), STAC-Attributes
+* Präsentation aktuellster Release: Redesign & Administrations-Oberfläche (Demo), STAC-Attributes, Sprache
 * ilicop.ch: Verbesserte Logausgabe (Demo)
+
+Features:
 * Umfrage Bedarf Mehrsprachigkeit der Validierung
 * Map Extent
-
+* Diff
 
 **********************
 
