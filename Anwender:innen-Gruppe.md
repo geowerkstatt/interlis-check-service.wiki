@@ -4,8 +4,8 @@
 
 Agenda:
 * Erfahrungsbericht geopilot Kt.SH
-* Erweiterungsvorhaben: Administrations-Oberfläche (Demo) / Verbesserte Logausgabe (Demo)
-* Prüfprofil-Support
+* Präsentation aktuellster Release: Redesign & Administrations-Oberfläche (Demo), STAC-Attributes
+* ilicop.ch: Verbesserte Logausgabe (Demo)
 * Umfrage Bedarf Mehrsprachigkeit der Validierung
 * Map Extent
 
