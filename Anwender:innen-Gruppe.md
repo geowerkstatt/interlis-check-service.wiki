@@ -1,3 +1,6 @@
+Link zum Diskussions-Board:
+https://github.com/GeoWerkstatt/geopilot/discussions
+
 ***************
 
 # User-Group Meeting #5, 02.04.2025 (13:30-15:00 Uhr), per Teams
