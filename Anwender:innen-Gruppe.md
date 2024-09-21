@@ -40,7 +40,7 @@ entschuldigt:
 ******
 Protokoll:
 Liegt in Form der Besprechungsfolien vor: 
-[20240918_UserGroup#4.pdf](https://github.com/GeoWerkstatt/interlis-check-service/files/14612444/20240918_UserGroup.4.pdf)
+[20240918_UserGroup#4.pdf](https://github.com/user-attachments/files/17083910/20240918_UserGroup.4.pdf)
 
 **********************
 
