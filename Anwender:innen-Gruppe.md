@@ -1,6 +1,12 @@
 ***************
 
-# User-Group Meeting #4, 18.09.2023 (13:30-14:30 Uhr), per Teams
+# User-Group Meeting #5, 02.04.2024 (13:30-14:30 Uhr), per Teams
+
+## Agenda:
+
+***************
+
+# User-Group Meeting #4, 18.09.2024 (13:30-14:30 Uhr), per Teams
 
 ## Agenda:
 Aktueller Release:
@@ -12,6 +18,29 @@ Features:
 * Umfrage Bedarf Mehrsprachigkeit der Validierung
 * Map Extent
 * Diff-Viewer
+
+******
+Teilnehmer:innen:
+- Maud Pfammatter, Kanton TG
+- Lea Felber, Kanton LU
+- Christoph Hösli, Kanton LU
+- Thomas Stadelmann, Kanton LU
+- Stefan Henrich, moflex / Geostandards.ch
+- Kuno Epper, Kanton SZ
+- Marc Schmid, BAZL
+- Urs Gyseler, Kanton SH
+- Romedi Filli, Kanton SH
+- Michael Burkard, Kanton TG
+- Philipp Lüthi, GeoWerkstatt
+- Oliver Grimm, GeoWerkstatt
+
+entschuldigt:
+- Christian Sieber, Kanton ZG
+
+******
+Protokoll:
+Liegt in Form der Besprechungsfolien vor: 
+[20240918_UserGroup#4.pdf](https://github.com/GeoWerkstatt/interlis-check-service/files/14612444/20240918_UserGroup.4.pdf)
 
 **********************
 
