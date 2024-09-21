@@ -1,6 +1,6 @@
 ***************
 
-# User-Group Meeting #5, 02.04.2024 (13:30-14:30 Uhr), per Teams
+# User-Group Meeting #5, 02.04.2025 (13:30-14:30 Uhr), per Teams
 
 ## Agenda:
 
